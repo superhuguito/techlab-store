@@ -1,0 +1,13 @@
+{
+  "name": "techlab-store",
+  "version": "1.0.0",
+  "description": "Herramienta CLI para gestionar productos de una tienda online usando FakeStore API",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
